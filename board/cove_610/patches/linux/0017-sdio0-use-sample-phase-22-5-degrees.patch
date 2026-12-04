@@ -1,0 +1,9 @@
+--- a/drivers/vendor/mmc/platform/sdhci_hi3516cv610.c
++++ b/drivers/vendor/mmc/platform/sdhci_hi3516cv610.c
+@@ -192,5 +192,5 @@ static nebula_timing g_timing_gpio_sdio0[] = {
+ 		.timing[IO_TYPE_CMD] = fixed_gpio_drv(TM_LVL_14, SR_LVL_0),
+ 		.timing[IO_TYPE_DATA] = fixed_gpio_drv(TM_LVL_14, SR_LVL_0),
+-		fixed_drv_samp_phase(PHASE_LVL_20, PHASE_LVL_4),
++		fixed_drv_samp_phase(PHASE_LVL_20, PHASE_LVL_2),
+ 	},
+ };

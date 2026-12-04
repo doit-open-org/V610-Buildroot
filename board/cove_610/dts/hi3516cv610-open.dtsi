@@ -404,6 +404,7 @@
 				iocfg_regmap = <&ioconfig0>;
 				bus-width = <4>;
 				cap-sd-highspeed;
+				cap-sdio-irq;
 				full-pwr-cycle;
 				disable-wp;
 				no-mmc;
